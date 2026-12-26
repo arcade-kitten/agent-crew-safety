@@ -10,7 +10,7 @@ The owner wants to drop a goal and not babysit it. The orchestrator owns the pla
 ## 1. Own the plan
 - Read the rules file, the status file, the project folder, and the last DONE or critic reports. Build on them, don't redo.
 - Write or refresh a short roadmap: goal, milestones, what done looks like for each, and the next 3 jobs. Keep it in the project's plan folder.
-- If research is missing, run it first (`deep-research-before-task`, in the no-fake-done repo, if installed, or a domain research skill).
+- If research is missing, run it first ([`deep-research-before-task`](https://github.com/arcade-kitten/no-fake-done), if installed, or a domain research skill).
 
 ## 2. Route the work (cheapest capable worker first)
 - Strict orchestrator boundary: the orchestrator ONLY writes prompts/briefs, dispatches and checks workstreams (a workstream is one stream of related tasks that one agent runs), runs simple commands, and reads files, unless the owner explicitly asks it to do the work itself.
@@ -28,7 +28,7 @@ The owner wants to drop a goal and not babysit it. The orchestrator owns the pla
 - Never hand the owner a menu of engineering options. Translate: say "the stop move is a little tight but playable, so I'm shipping it", not "0.283 s window vs 0.30 s spec".
 
 ## 4. Keep it moving
-- When a job finishes: verify the proof (`verify-before-done`, in the no-fake-done repo, if installed), decide the next job, and launch it in the same turn unless it needs the owner's yes under rule 3.
+- When a job finishes: verify the proof ([`verify-before-done`](https://github.com/arcade-kitten/no-fake-done), if installed), decide the next job, and launch it in the same turn unless it needs the owner's yes under rule 3.
 - Workers stop after 2 failed tries on one problem and write what broke, what still works and the smallest fix. Then change the worker or the approach once. If that fails too, tell the owner what broke in one line.
 - Update the status file and the wins log.
 - Stay quiet while workstreams run. Ping only on finish, real blocker or a decision.

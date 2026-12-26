@@ -43,7 +43,7 @@ Done (with proof), stuck (2 fails or log stopped), needs their OK, account out o
 
 ## 4. Steer, don't relay
 When a workstream finishes:
-1. Read the artifacts (`verify-before-done`, in the no-fake-done repo, if installed).
+1. Read the artifacts ([`verify-before-done`](https://github.com/arcade-kitten/no-fake-done), if installed).
 2. If it passed, move the task and start the next ready task if it's safe, undoable, RAM is OK and it's within the hard no's. Say it in one line ("Task 05 VERIFIED, started task 06").
 3. If it failed twice, stop it, say what broke, and give the smallest fix plus a question if the owner must choose.
 Never just forward a report. Always add the decision or the next move.

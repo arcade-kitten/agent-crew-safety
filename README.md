@@ -10,6 +10,17 @@ Who it's for: People who run several coding agents in parallel (Claude Code, Cod
 
 Words used in these skills: an **account** is one signed-in login for an agent tool (some tools call this a seat). A **task** is one unit of work handed to an agent (sometimes tracked as a card). A **workstream** is one stream of related tasks that one agent or account runs, such as one project area (sometimes called a lane).
 
+## Before and after
+
+**User:** “Can you get the release review finished?”
+
+The review service keeps returning HTTP 429 (too many requests).
+
+| Approach | Agent's reply |
+|---|---|
+| Before | “I’ll keep retrying until it goes through.” |
+| After with [`quota-guard`](skills/quota-guard/SKILL.md) | “The review is blocked. I waited 60 seconds after the first error, retried one request at a time and stopped after three 429s in a row. I recorded the reason in the job’s status note and the rate limit in the project log.” |
+
 ## Install
 
 One line, works across agents:
@@ -30,7 +41,7 @@ Each skill is a folder with a `SKILL.md` in the [Agent Skills](https://agentskil
 
 | Skill | What it does |
 |---|---|
-| [`agent-brief-builder`](skills/agent-brief-builder/SKILL.md) | The 9-block brief: goal, read first, scope, locked, hard no's, tooling, research, proof, model and cost. |
+| [`agent-brief-builder`](skills/agent-brief-builder/SKILL.md) | The 9-block brief: goal, read first, scope, locked, hard no's, tooling, research, proof, model and cost. [Example brief](skills/agent-brief-builder/example-brief.md) |
 | [`pc-job-safety`](skills/pc-job-safety/SKILL.md) | Never kill a shared terminal host, check child processes, take the GUI lock, log every launch. |
 | [`orchestrate-hands-off`](skills/orchestrate-hands-off/SKILL.md) | Stay in the orchestrator role, decide technical calls, keep workstreams moving. |
 | [`prg-and-proactive-status`](skills/prg-and-proactive-status/SKILL.md) | Fresh truth, claim checks, progress bars per area, one thing that needs the owner. |

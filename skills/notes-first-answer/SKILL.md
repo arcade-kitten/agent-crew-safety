@@ -10,7 +10,7 @@ The notes (an Obsidian notes folder or similar) are the second brain. Answering 
 ## Steps
 0. **Prior work first, then the graph, then the files.** Never read the whole notes library.
    - First check what's already done: existing audits, research reports, DONE files and the status file. If one covers the question, build on it and only research the delta.
-   - Then use the link graph (a notes library search tool, the MOC/index notes, backlinks) to find the few specific notes that matter.
+   - Then use the link graph (a notes library search tool, a MOC/index note, meaning a map or index note that links to related notes, or backlinks) to find the few specific notes that matter.
    - Then read only those files. Reading folders end to end or skimming everything is a fail.
 1. **Pick the notes library.**
    - Keep one notes library per area (for example music, life, games) plus a rules/status/skills folder.
